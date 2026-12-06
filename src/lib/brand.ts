@@ -1,0 +1,25 @@
+export const BRAND = {
+  name: "Techify Network",
+  wordmark: "techify.",
+  monogram: "t.",
+  email: "workstechify@gmail.com",
+  phoneDisplay: "+234 816 374 1854",
+  phoneRaw: "+2348163741854",
+  whatsappUrl: "https://wa.me/2348163741854",
+  tiktokHandle: "@techifynetwork",
+  tiktokUrl: "https://www.tiktok.com/@techifynetwork",
+  markets: [
+    "Nigeria",
+    "United States",
+    "United Kingdom",
+    "South Africa",
+    "Canada",
+  ],
+  navLinks: [
+    { label: "Home", href: "/" },
+    { label: "Services", href: "/services" },
+    { label: "Our Work", href: "/work" },
+    { label: "About", href: "/about" },
+    { label: "Contact", href: "/contact" },
+  ],
+} as const;
